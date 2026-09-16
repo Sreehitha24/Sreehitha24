@@ -37,12 +37,18 @@ I am passionate about building useful software, learning emerging technologies, 
 ![GitHub](https://img.shields.io/badge/GitHub-%23181717.svg?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-# 🚀 Featured Projects:
+## 🚀 Featured Projects
 
-- **PlacementHub** – A platform designed to help students prepare for placements with coding resources, aptitude materials, and career guidance.
-- **RiskShield** – An AI-based payment risk detection system for identifying suspicious transactions and managing investigations.
-- **MediBot** – An AI-based healthcare chatbot project.
-- **Bring the Hope** – A food donation application.
+- **[PlacementHub](https://github.com/Sreehitha24/PlacementHub)** – A platform designed to help students prepare for placements with coding resources, aptitude materials, and career guidance.  
+  🔗 [Live Demo](https://amiable-site-creation.lovable.app/)
+
+- **[RiskShield](https://github.com/Sreehitha24/RiskShield)** – A payment risk detection and monitoring dashboard for reviewing transaction risk and suspicious activity.  
+  🔗 [Live Demo](https://risk-shield-gules.vercel.app/)
+
+- **[NGO-Website](https://github.com/Sreehitha24/NGO-Website)** – A responsive NGO website for community outreach, project showcasing, and volunteer engagement.  
+  🔗 [Live Demo](https://ngo-website-beta-tawny.vercel.app/)
+
+- **[CloudRun Progression](https://github.com/Sreehitha24/cloudrun-progression)** – A Flask application with Docker and Google Cloud Build deployment workflow.
 
 # 📊 GitHub Stats:
 
