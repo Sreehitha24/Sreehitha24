@@ -7,9 +7,10 @@ I have experience working on software development projects and have completed an
 
 I am passionate about building useful software, learning emerging technologies, and developing solutions to real-world problems. I am actively looking for opportunities to gain hands-on experience, collaborate with others, and grow as a software professional.
 
+
 ## 🌐 Socials:
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL) [![Portfolio](https://img.shields.io/badge/Portfolio-000000.svg?logo=vercel&logoColor=white)](YOUR_PORTFOLIO_URL) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/keerthipati-sreehitha/) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:sreehithak625@gmail.com)
 
 # 💻 Tech Stack:
 
